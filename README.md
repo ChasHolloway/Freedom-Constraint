@@ -3,7 +3,7 @@
 
 The Freedom-Constraint (FC) Equation and Process, discovered and developed by Chas Holloway, is a fundamental law of system dynamics. FC provides a universal mathematical and operational method for calibrating, optimizing, and controlling dynamic systems. It increases operational efficiency while radically simplifying control system design.
 
-This public repository contains seven documents introducing the scientific foundations, operational principles, and experimental applications of FC.
+This public repository contains documents and source code introducing the scientific foundations, operational principles, and experimental applications of FC.
 
 ## Repository Contents
 
@@ -15,7 +15,7 @@ This public repository contains seven documents introducing the scientific found
 
 4. Published FC Patent  Provides access to the published U.S. patent application describing the Freedom-Constraint Equation and Process.
 
-5. BESS Simulation — Summary and Results  Presents the methodology and results of FC simulations involving Battery Energy Storage Systems (BESS), including energy dispatch and operational performance.
+5. BESS Simulation — [Summary and results](5.%20BESS%20sim%20run%20notes.md) and [FC BESS V5.1 source code](5.%20BESS%20sim%20v5.1.py). Presents the methodology and results of FC simulations involving Battery Energy Storage Systems (BESS), including energy dispatch and operational performance.
 
 6. The Game of Life LLM Analysis Instructions. If you want an LLM to analyze of run the GOL sim, give ythe LLM these instructions.
 
@@ -23,7 +23,7 @@ This public repository contains seven documents introducing the scientific found
 
 ## Additional Information
 
-This repository provides an introduction to FC for engineers, scientists, researchers, and potential commercial partners. Detailed implementation materials, BESS simulation source code, and ongoing research remain private.
+This repository provides an introduction to FC for engineers, scientists, researchers, and potential commercial partners. The FC BESS V5.1 source code is public. The seven-day input data and comparison emulator are outside this repository.
 
 For additional technical information, research inquiries, or commercial discussions, contact:
 
