@@ -7,19 +7,16 @@ This public repository contains documents and source code introducing the scient
 
 ## Repository Contents
 
-1. FC Process  Explains how the Freedom-Constraint Equation is translated into an operational process for calibration, optimization, and real-time control.
+**Start with [The FC Process, Version 4](1.%20FC%20Process.md)** to see how the equation, sensors, Rules, and actuators work together in a calibration cycle. Open the [illustrated PDF](The%20FC%20Process%20v.4.pdf) for the original page layout.
 
-2. FC Operational Definitions  Defines the fundamental variables, relationships, and terminology used throughout the FC framework.
-
-3. FC Physics  Examines the physical principles underlying FC and its relationship to energy, constraints, and system dynamics.
-
-4. Published FC Patent  Provides access to the published U.S. patent application describing the Freedom-Constraint Equation and Process.
-
-5. BESS Simulation — [Summary and results](5.%20BESS%20sim%20run%20notes.md) and [FC BESS V5.1 source code](5.%20BESS%20sim%20v5.1.py). Presents the methodology and results of FC simulations involving Battery Energy Storage Systems (BESS), including energy dispatch and operational performance.
-
-6. The Game of Life LLM Analysis Instructions. If you want an LLM to analyze of run the GOL sim, give ythe LLM these instructions.
-
-7. The GOL sim, written in C.
+| File | What to look for |
+| --- | --- |
+| [2. FC Operational Definitions](2.%20FC%20Operational%20Definitions.md) | Look up the terms and variables used in the paper. |
+| [4. Published U.S. patent application](4.%20FC%20Patent%20%E2%80%94%20US%202026-0259773%20A1.pdf) | Read the description, drawings, and claims in US 2026/0259773 A1. |
+| [5. BESS simulation results](5.%20BESS%20sim%20run%20notes.md) | Compare seven days of simulated operation of a 100 MWh battery energy storage system under FC V5.1 and the V1.3 emulator. |
+| [5. BESS simulation source code](5.%20BESS%20sim%20v5.1.py) | Inspect the Python implementation. The results file includes the command for the reported run with a 2% hold band. |
+| [6. Game of Life analysis instructions](6.%20FC%20GOL%20LLM%20Instructions.md) | Give these instructions and the C source file below to a language model to examine how FC controls the simulation. |
+| [7. Game of Life source code](7.%20FC%20GOL%20sim.c) | Trace how the simulation uses F to select a birth rule. The graphical application uses raylib and raygui. |
 
 ## Additional Information
 
@@ -27,4 +24,5 @@ This repository provides an introduction to FC for engineers, scientists, resear
 
 For additional technical information, research inquiries, or commercial discussions, contact:
 
-Chas Holloway chas@freeworldtheory.com
+Chas Holloway  
+[chas@freeworldtheory.com](mailto:chas@freeworldtheory.com)
