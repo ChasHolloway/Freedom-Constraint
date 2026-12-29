@@ -19,7 +19,7 @@ This public repository contains documents and source code introducing the scient
 | [7. Game of Life source code](7.%20FC%20GOL%20sim.c) | Trace how the simulation uses F to select a birth rule. The graphical application uses raylib and raygui. |
 | [8. DERMS simulation notes](8.%20DERMS%20Simulation%20Notes.md) | Compare all 20 runs and follow the Sustained Peak test on a 100 MW feeder. |
 | [9. DERMS Python source](9.%20DERMS%20Simulation.py) | Inspect the FC equation, device switching rules and mandatory restarts. |
-| [10. DERMS Simulation.zip](10.%20DERMS%20Simulation.zip) | Download the complete simulator with its browser interface, five demand profiles and verification tests. |
+| [10. DERMS Simulation.zip](10.%20DERMS%20Simulation.zip) | Download and extract the entire ZIP before running the simulator. Keep the five CSV demand profiles in the `environments` folder alongside `simulator.py`. |
 
 ## Additional Information
 
