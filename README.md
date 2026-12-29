@@ -17,7 +17,9 @@ This public repository contains documents and source code introducing the scient
 | [5. BESS simulation source code](5.%20BESS%20sim%20v5.1.py) | Inspect the Python implementation. The results file includes the command for the reported run with a 2% hold band. |
 | [6. Game of Life analysis instructions](6.%20FC%20GOL%20LLM%20Instructions.md) | Give these instructions and the C source file below to a language model to examine how FC controls the simulation. |
 | [7. Game of Life source code](7.%20FC%20GOL%20sim.c) | Trace how the simulation uses F to select a birth rule. The graphical application uses raylib and raygui. |
-| [8. FC DERMS Simulation.zip](8.%20FC%20DERMS%20Simulation.zip) | Compare managed and unmanaged demand on a 100 MW feeder across five load profiles. Unzip the package, run `python3 server.py` in the extracted `FC-DERMS` folder, and open `http://127.0.0.1:8765` in your browser. |
+| [8. DERMS simulation notes](8.%20DERMS%20Simulation%20Notes.md) | Compare all 20 runs and follow the Sustained Peak test on a 100 MW feeder. |
+| [9. DERMS Python source](9.%20DERMS%20Simulation.py) | Inspect the FC equation, device switching rules and mandatory restarts. |
+| [10. DERMS Simulation.zip](10.%20DERMS%20Simulation.zip) | Download the complete simulator with its browser interface, five demand profiles and verification tests. |
 
 ## Additional Information
 
