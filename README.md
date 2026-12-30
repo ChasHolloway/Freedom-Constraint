@@ -20,6 +20,7 @@ This public repository contains documents and source code introducing the scient
 | [08. DERMS simulation notes](08.%20DERMS%20Simulation%20Notes.md) | Compare all 20 runs and follow the Sustained Peak test on a 100 MW feeder. |
 | [09. DERMS Python source](09.%20DERMS%20Simulation.py) | Inspect the FC equation, device switching rules and mandatory restarts. |
 | [10. DERMS Simulation.zip](10.%20DERMS%20Simulation.zip) | Download and extract the entire ZIP before running the simulator. Keep the five CSV demand profiles in the `environments` folder alongside `simulator.py`. |
+| [11. The Ethics Engine](11.%20The%20Ethics%20Engine.md) | Read the invitation to researchers and prospective development partners. |
 
 ## Additional Information
 
